@@ -1,701 +1,335 @@
-<!DOCTYPE html>
-<html lang="en" data-theme="dark">
+  <!doctype html>
+  <html lang="en">
+    <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta name="theme-color" content="#ffffff">
+      <meta name="description" content="A story about early learning, child development, and the people who make childhood matter.">
+      <title>Sreepriya Radhakrishnan — A story about growing</title>
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="/styles.css">
+    </head>
+    <body>
+      <a class="skip-link" href="#story">Skip to the story</a>
+      <header class="site-header">
+        <a class="wordmark" href="#begin" aria-label="Sreepriya Radhakrishnan, beginning">SREEPRIYA RADHAKRISHNAN<span>•</span></a>
+        <span class="header-note">EDUCATION STRATEGY · PEOPLE DEVELOPMENT · INNOVATION</span>
+        <nav class="header-actions" aria-label="Explore more">
+          <a href="/blog/">Journal</a>
+          <a href="/media/">Media</a>
+          <a class="header-contact" href="https://forms.gle/gYN8CXZDqqpP4gGd7">Say hello <span aria-hidden="true">↗</span></a>
+        </nav>
+      </header>
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description"
-    content="Sreepriya Radhakrishnan is an education entrepreneur, program manager, curriculum designer, and community builder in India. Co-founder of PEHIA Foundation and Founder of Beyond Born Early Education Centre.">
-  <meta name="keywords"
-    content="Sreepriya Radhakrishnan, Education Entrepreneur India, Program Manager Kerala, Curriculum Designer India, Education Consultant India, Community Builder India, Early Childhood Education, Women in Technology, Education Innovation, Program Leadership">
-  <meta name="author" content="Sreepriya Radhakrishnan">
+      <aside class="story-rail" aria-label="Story chapters">
+        <span class="rail-label">THE STORY</span>
+        <nav>
+          <a href="#begin" aria-label="Chapter 1: The question" aria-current="step"><span>01</span><i>The question</i></a>
+          <a href="#why" aria-label="Chapter 2: The why"><span>02</span><i>The why</i></a>
+          <a href="#work" aria-label="Chapter 3: The work"><span>03</span><i>The work</i></a>
+          <a href="#tools" aria-label="Chapter 4: The tools"><span>04</span><i>The tools</i></a>
+          <a href="#ideas" aria-label="Chapter 5: The ideas"><span>05</span><i>The ideas</i></a>
+          <a href="#last" aria-label="Chapter 6: The next chapter"><span>06</span><i>The next chapter</i></a>
+        </nav>
+        <span class="rail-count"><b id="chapter-current">01</b> / 06</span>
+      </aside>
+      <div class="story-progress" aria-hidden="true"><span id="progress-fill"></span></div>
 
-  <!-- Open Graph / Facebook -->
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Sreepriya Radhakrishnan | Education Entrepreneur & Program Manager">
-  <meta property="og:description"
-    content="Building education ecosystems. Leading programs. Creating lasting impact. Explore the portfolio, curriculum workbooks, and initiatives of Sreepriya Radhakrishnan.">
-  <meta property="og:image" content="assets/workbook_mockups.png">
+      <main id="story">
+        <section class="chapter chapter-opening" id="begin" data-chapter="01">
+          <div class="chapter-inner opening-inner">
+            <div class="chapter-copy">
+              <p class="eyebrow"><span class="eyebrow-dot"></span> A practice shaped by curiosity</p>
+              <h1>Educator of<br><em>Educators</em></h1>
+              <p class="opening-deck"><b>Better education begins with the people who make it possible.</b>
 
-  <!-- Twitter -->
-  <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:title" content="Sreepriya Radhakrishnan | Education Entrepreneur & Program Manager">
-  <meta property="twitter:description"
-    content="Building education ecosystems. Leading programs. Creating lasting impact. Explore the portfolio, curriculum workbooks, and initiatives of Sreepriya Radhakrishnan.">
-  <meta property="twitter:image" content="assets/workbook_mockups.png">
+  I work at the intersection of education, psychology, and design thinking to help educational institutions, EdTech startups, and learning organisations strengthen their people, rethink their practices, and turn good ideas into meaningful impact.
 
-  <title>Sreepriya Radhakrishnan | Education Entrepreneur & Program Manager</title>
+  From classrooms to leadership teams, I'm interested in one question:
 
-  <link rel="stylesheet" href="styles.css">
-
-  <!-- Schema Markup (Structured Data) -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Sreepriya Radhakrishnan",
-    "url": "https://beyondborn.in",
-    "sameAs": [
-      "https://www.linkedin.com/in/sreepriyadotxyz",
-      "https://www.instagram.com/sreepriya.xyz"
-    ],
-    "jobTitle": "Education Entrepreneur & Program Manager",
-    "worksFor": [
-      {
-        "@type": "Organization",
-        "name": "Beyond Born Early Education Centre"
-      },
-      {
-        "@type": "Organization",
-        "name": "PEHIA Foundation"
-      }
-    ],
-    "description": "Education Entrepreneur, Program Manager, Curriculum Designer, and Community Builder based in India. Co-founder of PEHIA Foundation and Founder of Beyond Born Early Education Centre.",
-    "knowsAbout": ["Early Childhood Education", "Curriculum Design", "Program Management", "Community Building", "Education Innovation", "Women in Technology"]
-  }
-  </script>
-</head>
-
-<body>
-
-  <!-- ==========================================================================
-       GLOBAL HEADER
-       ========================================================================== -->
-  <header>
-    <div class="header-container">
-      <a href="#" class="logo" aria-label="Sreepriya Radhakrishnan Home">
-        Sreepriya Radhakrishnan
-        <span class="subtitle">Education Innovation</span>
-      </a>
-
-      <nav id="mainNav">
-        <ul class="nav-links">
-          <li><a href="#about" class="active">Overview</a></li>
-          <li><a href="#projects">Case Studies</a></li>
-          <li><a href="#what-i-do">What I Do</a></li>
-          <li><a href="#speaking">Speaking</a></li>
-          <li><a href="writing.html">Writing</a></li>
-          <li><a href="resources.html">Resources</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
-
-      <div class="nav-controls">
-        <button id="themeToggle" class="theme-toggle" aria-label="Toggle light and dark theme">
-          <span class="theme-toggle-thumb">
-            <svg viewBox="0 0 24 24">
-              <path
-                d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-12.728l.707.707m10.607 10.607l.707.707M12 7a5 5 0 100 10 5 5 0 000-10z"
-                stroke="currentColor" stroke-width="2" stroke-linecap="round" />
-            </svg>
-          </span>
-        </button>
-
-        <button id="mobileNavToggle" class="mobile-nav-toggle" aria-label="Toggle mobile navigation menu">
-          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path d="M4 6h16M4 12h16M4 18h16" />
-          </svg>
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <main>
-    <!-- ==========================================================================
-         HERO SECTION
-         ========================================================================== -->
-    <section class="hero" id="home">
-      <div class="hero-bg-blur"></div>
-      <div class="container hero-grid">
-        <div class="hero-content">
-          <span class="hero-pretitle text-reveal-container">
-            <span class="text-reveal-item">Education Entrepreneur & Program Manager</span>
-          </span>
-          <h1 class="hero-title text-reveal-container">
-            <span class="text-reveal-item" style="animation-delay: 0.2s;">Building Education.</span>
-            <span class="text-reveal-item serif-bold" style="animation-delay: 0.4s;">Leading Programs.</span>
-            <span class="text-reveal-item" style="animation-delay: 0.6s;">Creating Impact.</span>
-          </h1>
-          <div class="hero-taglines reveal reveal-delay-2">
-            <p>I turn ideas into meaningful learning experiences. I build products, programs, and communities that help
-              people grow.</p>
-          </div>
-          <div class="hero-cta reveal reveal-delay-3">
-            <a href="#contact" class="btn btn-primary">Work With Me</a>
-            <a href="#projects" class="btn btn-secondary">Explore Projects</a>
-          </div>
-        </div>
-
-        <div class="hero-visual reveal reveal-delay-4">
-          <div class="floating-card-wrapper glow-card">
-            <div class="floating-card-bg-grid"></div>
-            <div class="card-portrait">
-              <img src="assets/sreepriya.jpg" alt="Sreepriya Radhakrishnan">
-            </div>
-            <div class="card-philosophy-quote">
-              "I believe meaningful education happens when curiosity meets opportunity, and thoughtful programs create
-              lasting impact."
-            </div>
-            <div class="card-footer">
-              <span class="card-footer-text">Personal Philosophy</span>
-              <div class="card-footer-dots">
-                <span class="active"></span>
-                <span></span>
-                <span></span>
+  How do we help the people who educate others grow, lead, and do better work?</p>
+              <div class="opening-actions">
+                <a class="continue-link" href="#why"><span class="continue-icon">↓</span><span>Explore my work ↓<br><small>Begin the story</small></span></a>
+                <a class="button" href="#last">Book Training Session</a>
               </div>
             </div>
+            <div class="opening-image">
+              <img src="/images/sreepriya.jpg" alt="Sreepriya Radhakrishnan, early-years educator">
+              <span class="image-scribble" aria-hidden="true">Educator of Educators</span>
+              <span class="image-caption">Sreepriya Radhakrishnan · educator, builder, learner</span>
+              <span class="image-orbit orbit-one" aria-hidden="true"></span>
+              <span class="image-orbit orbit-two" aria-hidden="true"></span>
+            </div>
+            <span class="chapter-index">01 — 06</span>
           </div>
-        </div>
-      </div>
-    </section>
+        </section>
 
-    <!-- ==========================================================================
-         PHILOSOPHY SECTION
-         ========================================================================== -->
-    <section class="philosophy section-padding">
-      <div class="container">
-        <div class="philosophy-quote-wrapper reveal">
-          <span class="quote-icon">“</span>
-          <blockquote class="philosophy-quote">
-            "I don't just manage projects—I build ecosystems that create lasting impact."
-          </blockquote>
-          <span class="philosophy-author">Sreepriya Radhakrishnan</span>
-        </div>
-      </div>
-    </section>
+        <section class="chapter chapter-why" id="why" data-chapter="02">
+          <div class="chapter-inner why-inner">
+            <div class="chapter-heading">
+              <p class="eyebrow"><span class="eyebrow-dot"></span> Chapter 02 · The why</p>
+              <h2>The question behind<br><em>my work.</em></h2>
+              <p class="heading-aside">Improving education requires more than better methods. It requires better support for the people who teach, lead, and build.</p>
+              <nav class="why-nav" aria-label="The Why chapters" role="tablist">
+                <button class="why-nav-item active" type="button" role="tab" id="why-tab-1" aria-controls="why-slide-1" aria-selected="true" data-index="0">
+                  <span class="why-nav-num">01</span>
+                  <span class="why-nav-text"><b>The Question</b><small>Who supports the educators?</small></span>
+                </button>
+                <button class="why-nav-item" type="button" role="tab" id="why-tab-2" aria-controls="why-slide-2" aria-selected="false" data-index="1">
+                  <span class="why-nav-num">02</span>
+                  <span class="why-nav-text"><b>The Classroom</b><small>First lessons in building</small></span>
+                </button>
+                <button class="why-nav-item" type="button" role="tab" id="why-tab-3" aria-controls="why-slide-3" aria-selected="false" data-index="2">
+                  <span class="why-nav-num">03</span>
+                  <span class="why-nav-text"><b>The People</b><small>Educating educators</small></span>
+                </button>
+                <button class="why-nav-item" type="button" role="tab" id="why-tab-4" aria-controls="why-slide-4" aria-selected="false" data-index="3">
+                  <span class="why-nav-num">04</span>
+                  <span class="why-nav-text"><b>The Systems</b><small>Beyond isolated fixes</small></span>
+                </button>
+                <button class="why-nav-item" type="button" role="tab" id="why-tab-5" aria-controls="why-slide-5" aria-selected="false" data-index="4">
+                  <span class="why-nav-num">05</span>
+                  <span class="why-nav-text"><b>The Possibilities</b><small>Education · Psychology · Design</small></span>
+                </button>
+                <button class="why-nav-item" type="button" role="tab" id="why-tab-6" aria-controls="why-slide-6" aria-selected="false" data-index="5">
+                  <span class="why-nav-num">06</span>
+                  <span class="why-nav-text"><b>The Work Ahead</b><small>From the inside out</small></span>
+                </button>
+              </nav>
+            </div>
+            <div class="why-story">
+              <div class="why-stage" id="why-stage" tabindex="0" aria-label="Story chapter viewer">
+                <article class="why-slide active" id="why-slide-1" role="tabpanel" aria-labelledby="why-tab-1" data-index="0">
+                  <div class="why-slide-meta">
+                    <span class="why-tag">01 — THE QUESTION</span>
+                    <span class="why-number">01</span>
+                  </div>
+                  <h3 class="why-title">Who supports the people who educate everyone else?</h3>
+                  <div class="why-body">
+                    <p>We invest in children's education, develop curricula, adopt new technologies, and introduce new teaching methods.</p>
+                    <p>But how often do we invest in the people responsible for making all of it work?</p>
+                    <p>The educator navigating a challenging classroom. The school leader managing a team. The founder trying to build a sustainable institution. The EdTech team designing a product for a world they are still learning to understand.</p>
+                    <p>I've become increasingly interested in the people and systems behind education.</p>
+                    <p>Because improving education requires more than better teaching methods.</p>
+                    <div class="why-highlight">It requires better support for the people who teach, lead, build, and make decisions.</div>
+                    <p class="why-lead-question">That is the question behind my work.</p>
+                  </div>
+                </article>
 
-    <!-- ==========================================================================
-         WHO I AM & VALUES
-         ========================================================================== -->
-    <section class="who-we-are section-padding" id="about">
-      <div class="container who-we-are-grid">
-        <div class="who-we-are-left">
-          <span class="section-pretitle">The Architect</span>
-          <h2 class="reveal">Who I Am &<br>My Mission</h2>
-        </div>
+                <article class="why-slide" id="why-slide-2" role="tabpanel" aria-labelledby="why-tab-2" data-index="1" hidden>
+                  <div class="why-slide-meta">
+                    <span class="why-tag">02 — THE CLASSROOM</span>
+                    <span class="why-number">02</span>
+                  </div>
+                  <h3 class="why-title">My first lessons in building better education.</h3>
+                  <div class="why-body">
+                    <p>My journey began with early childhood education and the experience of building Beyond Born Early Education Centre.</p>
+                    <p>Working in education gave me a close view of the realities behind the ideas: classroom practices, educator development, parent expectations, operational challenges, and the everyday decisions that shape a child's experience.</p>
+                    <p>I learned that good intentions alone do not create good educational experiences.</p>
+                    <p>People need the right knowledge, practical tools, supportive environments, and systems that help them put their ideas into practice.</p>
+                    <p>The classroom became my starting point for understanding a much bigger question:</p>
+                    <blockquote class="why-quote">How might we help educational institutions become better places to learn, work, and grow?</blockquote>
+                  </div>
+                </article>
 
-        <div class="who-we-are-right reveal">
-          <div class="who-text">
-            <p>I am an entrepreneur and program manager passionate about designing meaningful educational experiences. I
-              believe education should not merely transfer knowledge—<strong>it should transform lives.</strong></p>
-            <br>
-            <p>Over the years I have built educational institutions, designed curriculum, launched learning products,
-              managed programs, built communities, and led multidisciplinary projects. My strength lies in connecting
-              strategy with execution. I enjoy taking ambitious ideas from whiteboard discussions to real-world
-              implementation.</p>
-            <br>
-            <p><strong>My Mission:</strong> To build education systems that are more accessible, engaging, inclusive,
-              and future-ready. To empower children, educators, and communities through thoughtful design and meaningful
-              programs.</p>
+                <article class="why-slide" id="why-slide-3" role="tabpanel" aria-labelledby="why-tab-3" data-index="2" hidden>
+                  <div class="why-slide-meta">
+                    <span class="why-tag">03 — THE PEOPLE</span>
+                    <span class="why-number">03</span>
+                  </div>
+                  <h3 class="why-title">Educating educators. Supporting leaders.</h3>
+                  <div class="why-body">
+                    <p>Educators are expected to support children's learning, development, and wellbeing. Leaders are expected to build teams, manage change, and create environments where people can thrive.</p>
+                    <p>Yet both groups need opportunities to learn, reflect, and develop themselves.</p>
+                    <p>My academic interests in psychology, particularly the human and organisational aspects of work, have strengthened my interest in educator development, workplace culture, motivation, communication, leadership, and team effectiveness.</p>
+                    <p>I want to contribute to a culture where educators are not simply trained to follow instructions, but supported to think critically, make informed decisions, and continuously improve their practice.</p>
+                    <p>And where leaders learn to build organisations that help their people do their best work.</p>
+                    <blockquote class="why-quote">Because those who educate others deserve educators of their own.</blockquote>
+                  </div>
+                </article>
+
+                <article class="why-slide" id="why-slide-4" role="tabpanel" aria-labelledby="why-tab-4" data-index="3" hidden>
+                  <div class="why-slide-meta">
+                    <span class="why-tag">04 — THE SYSTEMS</span>
+                    <span class="why-number">04</span>
+                  </div>
+                  <h3 class="why-title">Good education needs more than good educators.</h3>
+                  <div class="why-body">
+                    <p>A capable educator can transform a classroom. A capable leader can transform a team. But sustainable improvement requires the entire organisation to work towards the same purpose.</p>
+                    <p>I am interested in helping educational institutions examine the systems that shape their performance.</p>
+                    <p class="why-reflective">How are educators recruited, supported, and developed? How does organisational culture influence their work? How do leaders communicate expectations? Are training programs changing classroom practices? Do institutional processes support the outcomes they promise?</p>
+                    <p>I want to help institutions move beyond isolated interventions towards thoughtful, connected approaches to organisational development.</p>
+                    <p>The aim is not simply to identify what is going wrong.</p>
+                    <div class="why-highlight">It is to understand why, identify what can improve, and help people put those improvements into practice.</div>
+                  </div>
+                </article>
+
+                <article class="why-slide" id="why-slide-5" role="tabpanel" aria-labelledby="why-tab-5" data-index="4" hidden>
+                  <div class="why-slide-meta">
+                    <span class="why-tag">05 — THE POSSIBILITIES</span>
+                    <span class="why-number">05</span>
+                  </div>
+                  <h3 class="why-title">Where education meets psychology and design thinking.</h3>
+                  <div class="why-body">
+                    <p>Education is changing. New technologies are emerging, learning needs are evolving, and EdTech startups are rethinking how knowledge reaches people.</p>
+                    <p>But innovation is not just about introducing something new.</p>
+                    <p>It is about understanding people, identifying meaningful problems, testing assumptions, and designing solutions that work in real settings.</p>
+                    <p>I am interested in bringing together three perspectives:</p>
+                    <div class="why-pillars">
+                      <div class="pillar-card">
+                        <span class="pillar-name">EDUCATION</span>
+                        <p>Understanding learning environments, teaching practices, and institutional realities.</p>
+                      </div>
+                      <div class="pillar-card">
+                        <span class="pillar-name">PSYCHOLOGY</span>
+                        <p>Understanding people, motivation, behaviour, workplace relationships, and organisational culture.</p>
+                      </div>
+                      <div class="pillar-card">
+                        <span class="pillar-name">DESIGN THINKING</span>
+                        <p>Understanding needs, reframing problems, exploring possibilities, and testing solutions with people in mind.</p>
+                      </div>
+                    </div>
+                    <p>Together, these perspectives inform the kind of consulting practice I want to build: one that helps educational organisations develop their people, improve their practices, and make more thoughtful decisions.</p>
+                  </div>
+                </article>
+
+                <article class="why-slide" id="why-slide-6" role="tabpanel" aria-labelledby="why-tab-6" data-index="5" hidden>
+                  <div class="why-slide-meta">
+                    <span class="why-tag">06 — THE WORK AHEAD</span>
+                    <span class="why-number">06</span>
+                  </div>
+                  <h3 class="why-title">Helping the people who shape education shape it better.</h3>
+                  <div class="why-body">
+                    <p>My long-term vision is to become a trusted learning and development partner for educational institutions, EdTech startups, and organisations working to improve education.</p>
+                    <p>I want to work with school founders who want to build stronger institutions, leaders who want to develop better teams, educators who want to deepen their practice, and EdTech founders who want to create solutions grounded in the realities of education.</p>
+                    <p>Through consulting, training, research, and program development, I want to help bridge the gap between what educational organisations aspire to do and what they are equipped to do.</p>
+                    <p>I don't believe every organisation needs another framework or another training session.</p>
+                    <div class="why-highlight">Sometimes it needs a clearer understanding of its people. Sometimes it needs a better system. Sometimes it needs to ask a different question.</div>
+                    <p>My role is to help uncover those needs and work towards practical, sustainable solutions.</p>
+                    <div class="why-finale">
+                      <h4 class="why-finale-question">How might we help education become better from the inside out?</h4>
+                      <p>That is the question I want my work to keep exploring.</p>
+                      <p class="why-next-bridge">And that is where the next chapter begins.</p>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="why-controls">
+                <span id="why-count">01 / 06</span>
+                <button type="button" id="why-prev" class="why-btn" aria-label="Previous section" disabled>←</button>
+                <button type="button" id="why-next" class="why-btn" aria-label="Next section">→</button>
+                <button type="button" id="why-toggle-view" class="why-view-btn" aria-pressed="false">View all 6 parts</button>
+                <a class="continue-link continue-dark" href="#work"><span class="continue-icon">↓</span><span>Next: the work<br><small>Explore case studies</small></span></a>
+              </div>
+            </div>
+            <span class="chapter-index">02 — 06</span>
           </div>
+        </section>
 
-          <div class="values-header">
-            <h3>Core Values</h3>
-            <div class="values-grid">
-              <div class="value-card">
-                <div class="value-name">Purpose</div>
-                <div class="value-desc">Driving every action toward meaningful, long-term societal improvement.</div>
+        <section class="chapter chapter-work" id="work" data-chapter="03">
+          <div class="chapter-inner work-inner">
+            <div class="chapter-heading">
+              <p class="eyebrow"><span class="eyebrow-dot"></span> Chapter 03 · The work</p>
+              <h2>Ideas are only<br>the beginning.</h2>
+              <p class="heading-aside">The meaningful bit is what happens when they meet a real classroom, a real team, a real Tuesday.</p>
+            </div>
+            <div class="work-story">
+              <div class="work-stage" id="work-stage" aria-live="polite">
+                <span class="work-number" id="work-number">01</span>
+                <span class="work-type" id="work-type">LEARNING SPACES · PRESCHOOL OPERATIONS</span>
+                <h3 id="work-title">Schools build around curiosity.</h3>
+                <p id="work-description">Shaping the routines, team practices, and learning environment so children have space to follow a question—and educators have the support to follow along.</p>
+                <div class="work-outcome"><span>THE THREAD</span><b id="work-outcome">Less rushing through the day. More room to notice.</b></div>
+                <a class="project-read-more" id="project-read-more" href="/projects/preschool-curiosity/">Read the case study <span aria-hidden="true">↗</span></a>
               </div>
-              <div class="value-card">
-                <div class="value-name">Innovation</div>
-                <div class="value-desc">Integrating design thinking and AI to redefine pedagogical boundaries.</div>
-              </div>
-              <div class="value-card">
-                <div class="value-name">Execution</div>
-                <div class="value-desc">Transforming whiteboard strategies into tangible, scaling institutions.</div>
-              </div>
-              <div class="value-card">
-                <div class="value-name">Empathy</div>
-                <div class="value-desc">Placing human connection and child development at the core of designs.</div>
-              </div>
-              <div class="value-card">
-                <div class="value-name">Curiosity</div>
-                <div class="value-desc">Continuous search for better, more inclusive ways to deliver knowledge.</div>
-              </div>
-              <div class="value-card">
-                <div class="value-name">Leadership</div>
-                <div class="value-desc">Empowering cross-functional teams to build with clarity and purpose.</div>
+              <div class="work-controls">
+                <span id="work-count">01 / 04</span>
+                <button type="button" id="work-prev" aria-label="Previous project" disabled>←</button>
+                <button type="button" id="work-next" aria-label="Next project">→</button>
+                <a class="continue-link continue-dark" href="#tools"><span class="continue-icon">↓</span><span>Take a tool with you<br><small>Next: practical resources</small></span></a>
               </div>
             </div>
+            <span class="chapter-index">03 — 06</span>
           </div>
-        </div>
-      </div>
-    </section>
+        </section>
 
-    <!-- ==========================================================================
-         FEATURED EXPERIENCE (THINGS I'VE BUILT)
-         ========================================================================== -->
-    <section class="experience section-padding" id="projects">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-pretitle">Selected Work</span>
-          <h2 class="section-title">Things I've Built</h2>
-        </div>
-
-        <div class="projects-grid">
-          <!-- Project 01: Beyond Born -->
-          <div class="project-card glow-card reveal" data-project-id="beyondborn">
-            <div class="project-image-wrapper">
-              <img src="assets/bb-logo.png" alt="Beyond Born Early Education Centre Logo">
-            </div>
-            <div class="project-content">
-              <div class="project-meta">
-                <span class="project-role">Founder</span>
-                <span class="project-tag">Early Education</span>
+        <section class="chapter chapter-tools" id="tools" data-chapter="04">
+          <div class="chapter-inner tools-inner">
+            <div class="chapter-heading">
+              <p class="eyebrow"><span class="eyebrow-dot"></span> Chapter 04 · The tools</p>
+              <h2>Good intentions<br>need <em>good tools.</em></h2>
+              <p class="heading-aside">A little help for the work that happens between the big ideas.</p>
+              <label class="search-box"><span aria-hidden="true">⌕</span><span class="sr-only">Search resources</span><input id="resource-search" type="search" placeholder="Find a useful thing…" autocomplete="off"></label>
+              <div class="filter-list" role="group" aria-label="Filter resources by audience">
+                <button class="filter-chip active" type="button" data-filter="all" aria-pressed="true">Everything</button>
+                <button class="filter-chip" type="button" data-filter="educators" aria-pressed="false">Educators</button>
+                <button class="filter-chip" type="button" data-filter="families" aria-pressed="false">Families</button>
               </div>
-              <h3 class="project-card-title">Beyond Born Early Education Centre</h3>
-              <p class="project-description">Built and operate two premium preschool centres in Kochi focused on
-                child-centric, discovery-based early childhood education. Directed operations, parent experiences, and
-                spatial layouts.</p>
-              <div class="project-tags">
-                <span class="project-tag">Business</span>
-                <span class="project-tag">Curriculum Design</span>
-                <span class="project-tag">Teacher Development</span>
+            </div>
+            <div class="tools-story">
+              <div class="resource-stack" id="resource-grid">
+                <article class="resource-card" data-audience="educators" data-search="weekly classroom planner planning educators routines">
+                  <span class="resource-serial">TOOL 01</span><span class="resource-audience">FOR EDUCATORS</span>
+                  <h3>A calmer classroom week</h3><p>A flexible planner for routines, invitations, and the details that matter.</p>
+                  <a href="/downloads/classroom-week-planner.pdf" download>Download the planner <span aria-hidden="true">↓</span></a>
+                </article>
+                <article class="resource-card" data-audience="families" data-search="parent communication family conversation connection questions">
+                  <span class="resource-serial">TOOL 02</span><span class="resource-audience">FOR FAMILIES</span>
+                  <h3>Good questions, gently asked</h3><p>Conversation prompts for sharing the small stories that make up a day.</p>
+                  <a href="/downloads/family-conversation-prompts.csv" download>Download the prompt cards <span aria-hidden="true">↓</span></a>
+                </article>
               </div>
-              <span class="project-link">
-                View Case Study
-                <svg viewBox="0 0 24 24">
-                  <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                    stroke-linejoin="round" />
-                </svg>
-              </span>
+              <p class="empty-state" id="empty-state" hidden>No matches yet. Try another word.</p>
+              <div class="tools-foot"><span>USE WHAT HELPS. ADAPT WHAT DOESN'T.</span>            <a class="continue-link continue-dark" href="/blog/"><span class="continue-icon">↗</span><span>Stay for a thought<br><small>Open the journal</small></span></a></div>
             </div>
+            <span class="chapter-index">04 — 06</span>
           </div>
+        </section>
 
-          <!-- Project 02: PEHIA Foundation -->
-          <div class="project-card glow-card reveal" data-project-id="pehia">
-            <div class="project-image-wrapper">
-              <img src="assets/pehia.png" alt="PEHIA Foundation Logo">
+        <section class="chapter chapter-ideas" id="ideas" data-chapter="05">
+          <div class="chapter-inner ideas-inner">
+            <div class="chapter-heading">
+              <p class="eyebrow"><span class="eyebrow-dot"></span> Chapter 05 · The ideas</p>
+              <h2>Some questions<br>follow you <em>home.</em></h2>
             </div>
-            <div class="project-content">
-              <div class="project-meta">
-                <span class="project-role">Co-Founder</span>
-                <span class="project-tag">Community Building</span>
+            <div class="ideas-story">
+              <article class="idea-feature">
+                <span class="idea-kind">FROM THE JOURNAL · 4 MIN READ</span>
+                <span class="idea-quote-mark" aria-hidden="true">“</span>
+                <h3>When a Teacher Leaves, What Happens to the Trust?</h3>
+                <p>A while back, a few educators at my preschool resigned around the same time. Nothing dramatic. No scandal. People just moved on, the way people do.</p>
+                <a href="/blog/posts/the-teacher-left/">Read the reflection <span aria-hidden="true">↗</span></a>
+              </article>
+              <div class="idea-list">
+                <p class="list-label">MORE FROM THE JOURNAL</p>
+                <a href="/blog/posts/the-trouble-with-asking-children-what-they-want-to-become/"><span>01</span><b>The Trouble With Asking Children What They Want to Become</b><i>↗</i></a>
+                <a href="/blog/posts/the-movie-showed-me-the-world-the-book-answered-my-questions/"><span>02</span><b>The Movie Showed Me the World. The Book Answered My Questions.</b><i>↗</i></a>
+                <a href="/blog/posts/what-eykis-made-me-question-about-education/"><span>03</span><b>What Eykis Made Me Question About Education</b><i>↗</i></a>
+                <div class="media-note"><span class="media-symbol">◖))</span><p><b>Also, out loud.</b><br>Newspaper features, interviews, and talks about learning.<br><a href="/media/">Explore featured media ↗</a></p></div>
+                <a class="continue-link continue-dark" href="#last"><span class="continue-icon">↓</span><span>And now, your turn<br><small>Next: the next chapter</small></span></a>
               </div>
-              <h3 class="project-card-title">PEHIA Foundation</h3>
-              <p class="project-description">Helped establish one of Kerala's leading women-in-tech non-profit
-                communities. Designed mentorship frameworks, corporate partnerships, and technical bootcamps to close
-                gender gaps.</p>
-              <div class="project-tags">
-                <span class="project-tag">Program Design</span>
-                <span class="project-tag">Volunteer Management</span>
-                <span class="project-tag">Strategic Planning</span>
-              </div>
-              <span class="project-link">
-                View Case Study
-                <svg viewBox="0 0 24 24">
-                  <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                    stroke-linejoin="round" />
-                </svg>
-              </span>
             </div>
+            <span class="chapter-index">05 — 06</span>
           </div>
+        </section>
 
-          <!-- Project 03: Educational Workbook Series -->
-          <div class="project-card glow-card reveal" data-project-id="workbooks">
-            <div class="project-image-wrapper">
-              <img src="assets/workbook_mockups.png" alt="Educational Workbook Series Mockup">
+        <section class="chapter chapter-last" id="last" data-chapter="06">
+          <div class="chapter-inner last-inner">
+            <div class="last-story">
+              <p class="eyebrow"><span class="eyebrow-dot"></span> Chapter 06 · The next chapter</p>
+              <h2>The best stories<br>are <em>still growing.</em></h2>
+              <p>Maybe you’re building a learning space. Maybe you’re curious about a child’s big feelings. Maybe you just have a question. There’s room for you here.</p>
+              <div class="last-actions"><a class="button" href="https://forms.gle/gYN8CXZDqqpP4gGd7">Start a conversation <span aria-hidden="true">↗</span></a><a class="button" href="https://calendar.app.google/UugbaMWWsAD3cCXj8" target="_blank" rel="noopener noreferrer">Schedule a call with me <span aria-hidden="true">↗</span></a><a class="restart-link" href="#begin">Read it again from the beginning ↑</a></div>
             </div>
-            <div class="project-content">
-              <div class="project-meta">
-                <span class="project-role">Curriculum Designer</span>
-                <span class="project-tag">Product Design</span>
-              </div>
-              <h3 class="project-card-title">Educational Workbook Series</h3>
-              <p class="project-description">Designed original, highly interactive workbook series for Pre-KG, LKG, and
-                UKG. Focuses on Activity-Based Learning, school readiness, cognitive milestones, and fine motor skills.
-              </p>
-              <div class="project-tags">
-                <span class="project-tag">Cognitive Progression</span>
-                <span class="project-tag">Tactile Integration</span>
-                <span class="project-tag">Literacy & Numeracy</span>
-              </div>
-              <span class="project-link">
-                View Case Study
-                <svg viewBox="0 0 24 24">
-                  <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                    stroke-linejoin="round" />
-                </svg>
-              </span>
-            </div>
+            <div class="last-art" aria-hidden="true"><span class="sun-core"></span><span class="sun-ray ray-1"></span><span class="sun-ray ray-2"></span><span class="sun-ray ray-3"></span><span class="sun-ray ray-4"></span><span class="sun-ray ray-5"></span><span class="sun-ray ray-6"></span><span class="sun-word">keep<br>growing</span></div>
+            <span class="chapter-index">06 — 06</span>
           </div>
-
-
-    </section>
-
-    <!-- ==========================================================================
-         WHAT I DO (CAPABILITIES)
-         ========================================================================== -->
-    <section class="capabilities section-padding" id="what-i-do">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-pretitle">Expertise</span>
-          <h2 class="section-title">What I Do</h2>
-        </div>
-
-        <div class="capabilities-grid reveal">
-          <!-- Item 1 -->
-          <div class="capability-card glow-card">
-            <div class="capability-icon">
-              <svg viewBox="0 0 24 24">
-                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round" />
-              </svg>
-            </div>
-            <div>
-              <h3 class="capability-title">Education Strategy</h3>
-              <p class="capability-description">Helping schools and organizations outline and build sustainable,
-                meaningful learning systems that grow.</p>
-            </div>
-          </div>
-
-          <!-- Item 2 -->
-          <div class="capability-card glow-card">
-            <div class="capability-icon">
-              <svg viewBox="0 0 24 24">
-                <path d="M9 11l3 3L22 4M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11" stroke="currentColor"
-                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-              </svg>
-            </div>
-            <div>
-              <h3 class="capability-title">Program Management</h3>
-              <p class="capability-description">Managing complex programs from whiteboard to real-world launch while
-                balancing stakeholders, budgets, and timelines.</p>
-            </div>
-          </div>
-
-          <!-- Item 3 -->
-          <div class="capability-card glow-card">
-            <div class="capability-icon">
-              <svg viewBox="0 0 24 24">
-                <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10zM12 6v6l4 2"
-                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-              </svg>
-            </div>
-            <div>
-              <h3 class="capability-title">Curriculum Design</h3>
-              <p class="capability-description">Designing original, child-centric activities and workbook blueprints
-                rooted in progressive development milestones.</p>
-            </div>
-          </div>
-
-          <!-- Item 4 -->
-          <div class="capability-card glow-card">
-            <div class="capability-icon">
-              <svg viewBox="0 0 24 24">
-                <path
-                  d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M9 7a4 4 0 11-8 0 4 4 0 018 0zm14 14v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"
-                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-              </svg>
-            </div>
-            <div>
-              <h3 class="capability-title">Community Building</h3>
-              <p class="capability-description">Fostering active engagement and peer-to-peer mentoring networks that
-                scale organically and drive change.</p>
-            </div>
-          </div>
-
-        </div>
-
-
-      </div>
-      </div>
-    </section>
-
-    <!-- ==========================================================================
-         IMPACT NUMBERS
-         ========================================================================== -->
-    <section class="impact section-padding" id="impact">
-      <div class="container">
-        <div class="impact-grid">
-          <div class="impact-item">
-            <span class="counter impact-number" data-target="2" data-suffix="+">0</span>
-            <span class="impact-label">Schools Built & Operated</span>
-          </div>
-          <div class="impact-item">
-            <span class="counter impact-number" data-target="100" data-suffix="+">0</span>
-            <span class="impact-label">Children Impacted</span>
-          </div>
-          <div class="impact-item">
-            <span class="counter impact-number" data-target="10" data-suffix="+">0</span>
-            <span class="impact-label">Curriculum Workbooks</span>
-          </div>
-          <div class="impact-item">
-            <span class="counter impact-number" data-target="5000" data-suffix="+">0</span>
-            <span class="impact-label">Community Members</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-
-    <!-- ==========================================================================
-         SKILLS SECTION
-         ========================================================================== -->
-    <section class="skills section-padding">
-      <div class="container skills-wrapper">
-        <div class="section-header reveal">
-          <span class="section-pretitle">The Toolkit</span>
-          <h2 class="section-title">Core Competencies</h2>
-        </div>
-
-        <div class="skills-grid reveal">
-          <span class="skill-tag">Program Management</span>
-          <span class="skill-tag">Curriculum Design</span>
-          <span class="skill-tag">Education Strategy</span>
-          <span class="skill-tag">Leadership</span>
-          <span class="skill-tag">Business Operations</span>
-          <span class="skill-tag">Community Building</span>
-          <span class="skill-tag">Stakeholder Management</span>
-          <span class="skill-tag">Workshop Facilitation</span>
-          <span class="skill-tag">Public Speaking</span>
-          <span class="skill-tag">Brand Building</span>
-          <span class="skill-tag">Design Thinking</span>
-          <span class="skill-tag">AI for Education</span>
-          <span class="skill-tag">Team Building</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==========================================================================
-         SPEAKING & TRAINING
-         ========================================================================== -->
-    <section class="speaking section-padding" id="speaking">
-      <div class="container speaking-grid">
-        <div class="speaking-left reveal">
-          <span class="section-pretitle">Public Offerings</span>
-          <h2 class="magazine-title" style="margin-bottom: 2rem;">Speaking &amp;<br>Consulting</h2>
-
-          <div class="speaking-table">
-            <div class="speaking-row">
-              <span class="speaking-topic-name">Teacher Training &amp; Pedagogy</span>
-              <span class="speaking-topic-tag">Workshop</span>
-            </div>
-            <div class="speaking-row">
-              <span class="speaking-topic-name">Women in STREAM</span>
-              <span class="speaking-topic-tag">Keynote</span>
-            </div>
-            <div class="speaking-row">
-              <span class="speaking-topic-name">STREAM, Motivation &amp; Gender Equality</span>
-              <span class="speaking-topic-tag">Keynote &amp; Workshop</span>
-            </div>
-
-            <div class="speaking-row">
-              <span class="speaking-topic-name">Leadership, Community &amp; Social Impact</span>
-              <span class="speaking-topic-tag">Speaker &amp; Workshop</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="speaking-right reveal">
-          <div class="speaking-cta-card">
-            <h3 class="speaking-cta-title">Request a Collaboration</h3>
-            <p class="speaking-cta-text">I am available for keynote presentations, specialized teacher workshops, and
-              institutional curriculum design consulting. Let's design programs that inspire educators and children.</p>
-            <a href="#contact" class="btn btn-primary" style="width: 100%;">Get in Touch</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-
-    <!-- ==========================================================================
-         MEDIA & PRESS SECTION
-         ========================================================================== -->
-    <section class="media section-padding" id="media">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-pretitle">Press &amp; Recognition</span>
-          <h2 class="section-title">In the Media</h2>
-        </div>
-
-        <!-- Subsection 1: Key Honors & Recognitions -->
-        <div class="media-subsection reveal">
-          <h3 class="media-subtitle">Key Honors</h3>
-          <div class="honors-grid">
-            <!-- Honor Card 1: CMX Scholar -->
-            <div class="honor-card glow-card">
-              <div class="honor-badge">
-                <svg class="honor-icon" viewBox="0 0 24 24" width="16" height="16">
-                  <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
-                    fill="currentColor" />
-                </svg>
-                <span>Global Recognition</span>
-              </div>
-              <h4 class="honor-title">CMX Scholar 2019</h4>
-              <p class="honor-desc">Selected as one of the few global scholars by CMX (the premier organization for
-                community professionals), recognizing Sreepriya's outstanding leadership, community architecture, and
-                contributions in building sustainable tech ecosystems.</p>
-              <div class="honor-meta">Awarded by CMX Global</div>
-            </div>
-
-            <!-- Honor Card 2: Asianet Nominee -->
-            <div class="honor-card glow-card">
-              <div class="honor-badge">
-                <svg class="honor-icon" viewBox="0 0 24 24" width="16" height="16">
-                  <path d="M12 15a3 3 0 100-6 3 3 0 000 6z" fill="currentColor" />
-                  <path fill-rule="evenodd"
-                    d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm0 18a8 8 0 100-16 8 8 0 000 16z"
-                    clip-rule="evenodd" fill="currentColor" />
-                </svg>
-                <span>State Nominations</span>
-              </div>
-              <h4 class="honor-title">Asianet Stree Shakthi Award Nominee 2018</h4>
-              <p class="honor-desc">Nominated in the Science &amp; Technology category for pioneering work in closing
-                the gender digital gap in Kerala through non-profit leadership, community workshops, and technology
-                education initiatives.</p>
-              <div class="honor-meta">Nominated by Asianet News</div>
-            </div>
-
-            <!-- Honor Card : Featured in Book -->
-            <div class="honor-card glow-card">
-              <div class="honor-badge">
-                <svg class="honor-icon" viewBox="0 0 24 24" width="16" height="16">
-                  <path d="M12 15a3 3 0 100-6 3 3 0 000 6z" fill="currentColor" />
-                  <path fill-rule="evenodd"
-                    d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm0 18a8 8 0 100-16 8 8 0 000 16z"
-                    clip-rule="evenodd" fill="currentColor" />
-                </svg>
-                <span>Featured in Book</span>
-              </div>
-              <h4 class="honor-title">Featured in the Book "Ideas Incarnated: Story of 8 Keralities"</h4>
-              <p class="honor-desc">Selected as one of the Keralities who forged their own path, from vision to action.
-              </p>
-              <div class="honor-meta">Published by St Teresa's College, Ernakulam</div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Subsection 2: Newspaper Reports & Articles -->
-        <div class="media-subsection reveal" style="margin-top: 5rem;">
-          <h3 class="media-subtitle">Press Reports</h3>
-          <div class="press-grid" id="pressGrid">
-            <!-- Dynamic Press Cards Loaded by JS -->
-          </div>
-        </div>
-
-        <!-- Subsection 3: Talks & Video Features -->
-        <div class="media-subsection reveal" style="margin-top: 5rem;">
-          <h3 class="media-subtitle">Videos &amp; Features</h3>
-          <div class="videos-grid" id="videosGrid">
-            <!-- Dynamic Video Cards Loaded by JS -->
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ==========================================================================
-         CALL TO ACTION & CONTACT
-         ========================================================================== -->
-    <section class="contact section-padding" id="contact">
-      <div class="container contact-layout">
-        <div class="contact-info reveal">
-          <span class="section-pretitle">Get In Touch</span>
-          <h2>Let's build<br>something<br>meaningful.</h2>
-          <p>Whether you're building a school, scaling a curriculum product, starting a mentoring community, or planning
-            an ambitious education program, I'd love to collaborate.</p>
-
-          <div class="contact-channels">
-            <a href="https://www.linkedin.com/in/sreepriyadotxyz" target="_blank" rel="noopener"
-              class="contact-channel-item">
-              <div class="contact-channel-icon">
-                <svg viewBox="0 0 24 24">
-                  <path
-                    d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.8v8.37h2.8v-4.67c0-.25.015-.51.09-.69.2-.5.65-1 1.41-1 1 0 1.39.75 1.39 1.86v4.5h2.8M6.5 8.37a1.37 1.37 0 1 0 0-2.75 1.37 1.37 0 0 0 0 2.75M8 18.5V10.13H5.2V18.5H8z"
-                    fill="currentColor" />
-                </svg>
-              </div>
-              <div class="contact-channel-details">
-                <span class="contact-channel-label">LinkedIn</span>
-                <span class="contact-channel-val">Sreepriya Radhakrishnan</span>
-              </div>
-            </a>
-
-            <a href="mailto:sreepriya@pehia.org" class="contact-channel-item">
-              <div class="contact-channel-icon">
-                <svg viewBox="0 0 24 24">
-                  <path
-                    d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"
-                    fill="currentColor" />
-                </svg>
-              </div>
-              <div class="contact-channel-details">
-                <span class="contact-channel-label">Email</span>
-                <span class="contact-channel-val">connect@sreepriya.xyz </span>
-              </div>
-            </a>
-
-            <a href="https://www.instagram.com/sreepriya.xyz" target="_blank" rel="noopener"
-              class="contact-channel-item">
-              <div class="contact-channel-icon">
-                <svg viewBox="0 0 24 24">
-                  <path
-                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"
-                    fill="currentColor" />
-                </svg>
-              </div>
-              <div class="contact-channel-details">
-                <span class="contact-channel-label">Instagram</span>
-                <span class="contact-channel-val">@sreepriya.xyz</span>
-              </div>
-            </a>
-          </div>
-        </div>
-
-
-      </div>
-    </section>
-  </main>
-
-  <!-- ==========================================================================
-       GLOBAL FOOTER
-       ========================================================================== -->
-  <footer>
-    <div class="container footer-grid">
-      <div class="footer-copy">
-        &copy; 2026 <span class="serif-brand">Sreepriya Radhakrishnan</span>. All rights reserved.
-      </div>
-
-      <div class="footer-socials">
-        <a href="https://www.linkedin.com/in/sreepriyadotxyz\" target="_blank" rel="noopener"
-          class="footer-social-link">LinkedIn</a>
-        <a href="mailto:connect@sreepriya.xyz" class="footer-social-link">Email</a>
-        <a href="https://www.instagram.com/sreepriya.xyz" target="_blank" rel="noopener"
-          class="footer-social-link">Instagram</a>
-      </div>
-
-      <div class="footer-accessibility">
-        This website is built with AI.
-      </div>
-    </div>
-  </footer>
-
-  <!-- ==========================================================================
-       FULLSCREEN OVERLAY MODAL
-       ========================================================================== -->
-  <div class="overlay-modal" id="overlayModal">
-    <div class="overlay-header">
-      <div class="overlay-header-container">
-        <span class="logo">
-          Sreepriya Radhakrishnan
-          <span class="subtitle">Case File</span>
-        </span>
-        <button class="overlay-close-btn" id="closeOverlayBtn" aria-label="Close case file view">
-          Close Case
-          <svg viewBox="0 0 24 24">
-            <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
-          </svg>
-        </button>
-      </div>
-    </div>
-
-    <div class="overlay-content" id="overlayInner">
-      <!-- Dynamic Case Study Content or Article Content goes here -->
-    </div>
-  </div>
-
-  <script src="app.js"></script>
-</body>
-
-</html>
+          <footer class="story-footer"><span>© Sreepriya Radhakrishnan</span><span>Made of good questions <b>•</b></span><a href="https://linkedin.com/in/sreepriyadotxyz" target="_blank" rel="noreferrer">LinkedIn ↗</a></footer>
+        </section>
+      </main>
+      <script src="/script.js"></script>
+    </body>
+  </html>
