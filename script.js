@@ -1,3 +1,4 @@
+const siteRoot = new URL(".", document.currentScript.src);
 const chapters = [...document.querySelectorAll(".chapter")];
 const chapterLinks = [...document.querySelectorAll(".story-rail nav a")];
 const currentChapter = document.querySelector("#chapter-current");
@@ -160,28 +161,28 @@ const projects = [
     title: "Schools build around curiosity.",
     description: "Shaping the routines, team practices, and learning environment so children have space to follow a question—and educators have the support to follow along.",
     outcome: "Less rushing through the day. More room to notice.",
-    url: "/projects/preschool-curiosity/",
+    url: new URL("projects/preschool-curiosity/", siteRoot).pathname,
   },
   {
     type: "CURRICULUM DEVELOPMENT · HOME LEARNING",
     title: "The Home Curriculum.",
     description: "A complete home school curriculum and parent guide for children aged 2 to 6, designed to make early learning at home feel warm, intentional, and joyful.",
     outcome: "A clear, confident place for parents to begin.",
-    url: "/projects/inquiry-curriculum/",
+    url: new URL("projects/inquiry-curriculum/", siteRoot).pathname,
   },
   {
     type: "PARENT EDUCATION · FAMILY LEARNING",
     title: "A better conversation at home.",
     description: "Helping parents be more mindful and intentional in everyday moments with their children, from presence and play to observation and response.",
     outcome: "More presence, confidence, and connection at home.",
-    url: "/projects/family-partnerships/",
+    url: new URL("projects/family-partnerships/", siteRoot).pathname,
   },
   {
     type: "EDUCATOR DEVELOPMENT · PEOPLE & CULTURE",
     title: "Educating the Educators",
     description: "Supporting educators to reflect, build their practice, and make informed decisions—and helping leaders create the conditions for teams to thrive.",
     outcome: "Those who educate others deserve educators of their own.",
-    url: "/projects/educating-the-educators/",
+    url: new URL("projects/educating-the-educators/", siteRoot).pathname,
   },
 ];
 let projectIndex = 0;

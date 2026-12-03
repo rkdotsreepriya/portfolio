@@ -14,14 +14,14 @@ Pages use extensionless, trailing-slash URLs. Put each page in an `index.html` i
 | Project case study | `projects/my-project/index.html` | `/projects/my-project/` |
 | Media listing | `media/index.html` | `/media/` |
 
-The homepage is available at `/index/`; `/` remains as a fallback. Use lowercase folder names with hyphens. Link to the homepage with `/index/` (or `/index/#work` for a section) and to other local pages with root-relative URLs such as `/blog/posts/my-article/`, not `.html` paths. Static hosting must serve a folder's `index.html` for its trailing-slash URL (directory index support).
+The homepage is available at `/index/`; `/` remains as a fallback. Use lowercase folder names with hyphens. Use paths relative to the current page when linking to local pages and assets; avoid paths beginning with `/`, which escape the repository path when deployed as a GitHub Pages project site. Static hosting must serve a folder's `index.html` for its trailing-slash URL (directory index support).
 
 ## Add a blog article
 
 1. Copy an existing article folder, such as `blog/posts/asha-worker-workshop/`, to `blog/posts/my-article/`.
 2. Edit the new `index.html`: update the title, description, date, tags, byline, and article body. Keep the shared header and footer; write the article inside `<article class="article-body">`.
-3. If you have images, put them under `images/blog/` and use root-relative paths, for example `<img src="/images/blog/my-photo.jpg" alt="A useful description">`.
-4. Add a card to `blog/index.html` inside `<section class="blog-list">`. Copy an existing `<article class="blog-card">` and update its title, summary, category/date/read-time line, illustration text, and links. Point its artwork, title, and “Read the article” links to the new route, e.g. `/blog/posts/my-article/`.
+3. If you have images, put them under `images/blog/` and use a path relative to the article page, for example `<img src="../../../images/blog/my-photo.jpg" alt="A useful description">`.
+4. Add a card to `blog/index.html` inside `<section class="blog-list">`. Copy an existing `<article class="blog-card">` and update its title, summary, category/date/read-time line, illustration text, and links. From this listing, point its artwork, title, and “Read the article” links to the new route, e.g. `posts/my-article/`.
 5. Check the listing and the new article in a browser. The first card is styled as the featured, full-width card.
 
 ## Add a work slide and project page
@@ -37,7 +37,7 @@ The Chapter 03 carousel reads its slides from the `projects` array in `script.js
      title: "A clear project title.",
      description: "What the work involved.",
      outcome: "The main result or takeaway.",
-     url: "/projects/my-project/",
+     url: new URL("projects/my-project/", siteRoot).pathname,
    },
    ```
 
